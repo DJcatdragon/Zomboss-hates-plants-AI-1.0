@@ -1,0 +1,19 @@
+{
+  "name": "Zomboss Hates Plants AI",
+  "short_name": "Zomboss AI",
+  "description": "Private on-device AI chat",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10131d",
+  "theme_color": "#10131d",
+  "icons": [
+    {
+      "src": "./zomboss-cover.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
